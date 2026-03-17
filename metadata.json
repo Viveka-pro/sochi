@@ -1,0 +1,5 @@
+{
+  "name": "Avito Sochi Scraper Console",
+  "description": "Поиск и фильтрация объявлений о продаже квартир в Сочи от собственников с выгрузкой в Google Таблицы.",
+  "requestFramePermissions": []
+}
